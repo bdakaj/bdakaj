@@ -1,0 +1,20 @@
+### Hi, I'm Bledar 👋
+
+Senior QA Automation Engineer with 7+ years of experience in UI, API and end-to-end testing. I own quality from requirements and API contracts to the release go/no-go, and I build AI agents that make QA faster without lowering the bar: every finding is verified in code.
+
+**Now:** Playwright + TypeScript automation, release readiness, and Claude Code agents that analyze tickets, compare releases and generate tests.
+
+**Stack:** Playwright · TypeScript · Python · Java · Selenium · Cypress · RestAssured · Postman · Swagger/OpenAPI · SQL · Jenkins · Git · Jira · Zephyr · Xray · Claude Code
+
+### Featured projects
+
+| Project | What it is |
+|---|---|
+| [**claude-qa-agents**](https://github.com/bdakaj/claude-qa-agents) | Five Claude Code commands for QA: verified ticket analysis, change inspection, cherry-pick-aware release comparison, Zephyr test case creation, and Playwright tests that debug themselves until they pass. |
+| [**qa-agent-dashboard**](https://github.com/bdakaj/qa-agent-dashboard) | A local web UI for those agents: live run streaming, the Jira "Ready for Testing" queue, searchable reports and run history. Zero dependencies, demo mode included. |
+
+Most of my production work lives in private client repositories; these projects show the same approach in the open.
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/bledardakaj/)
