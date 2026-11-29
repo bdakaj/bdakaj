@@ -10,9 +10,9 @@ Senior QA Automation Engineer with 7+ years of experience in UI, API and end-to-
 
 | Project | What it is |
 |---|---|
-| [**claude-code-qa-agents**](https://github.com/bdakaj/claude-code-qa-agents) | Five Claude Code commands for QA: verified ticket analysis, change inspection, cherry-pick-aware release comparison, Zephyr test case creation, and Playwright tests that debug themselves until they pass. |
 | [**playwright-callcenter-e2e**](https://github.com/bdakaj/playwright-callcenter-e2e) | A small inbound call center and a Playwright + TypeScript suite for it: several agents in one test, real browser microphone handling, queue routing, hold/mute and timeouts. Runs in GitHub Actions. |
-| [**qa-ai-assisted-dashboard**](https://github.com/bdakaj/qa-ai-assisted-dashboard) | A local web UI for those agents: live run streaming, the Jira "Ready for Testing" queue, searchable reports and run history. Zero dependencies, demo mode included. |
+| [**qa-ai-assisted-dashboard**](https://github.com/bdakaj/qa-ai-assisted-dashboard) | A local web UI for my Claude Code QA agents (next row): live run streaming, the Jira "Ready for Testing" queue, searchable reports and run history. Zero dependencies, demo mode included. |
+| [**claude-code-qa-agents**](https://github.com/bdakaj/claude-code-qa-agents) | The five Claude Code commands behind the dashboard: verified ticket analysis, change inspection, cherry-pick-aware release comparison, Zephyr test case creation, and Playwright tests that debug themselves until they pass. |
 
 Most of my production work lives in private client repositories; these projects show the same approach in the open.
 
